@@ -1,0 +1,17 @@
+<h2>Register Player</h2>
+
+<%# Her lages det bokser som kan skrive inn i som kan sende informasjonen ved bruk av dataen som er definert etter name. %>
+<form method="post">
+    <label for="name">Username</label>
+    <input type="text" name="username" required/>
+    <br /><br />
+    <label for="name">Passsword</label>
+    <input type="password" name="password" minlength="8" maxlength="24" required/>
+    <br /><br />
+    <button type="submit" value="Sign in">Submit</button>
+</form>
+
+
+
+
+<%# for password purposes   pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" %>
