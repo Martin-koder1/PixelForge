@@ -1,9 +1,10 @@
+echo "# PixelForge" >> README.md
 git init
-git add
-git commit -m "Første commit"
-git remote add origin <url-til-github-repo>
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Martin-koder1/PixelForge.git
 git push -u origin main
-
 
 https://pixabay.com/vectors/anvil-hammer-blacksmith-forging-2284960/
 https://www.1001fonts.com/pixel-fonts.html?page=2
